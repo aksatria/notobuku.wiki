@@ -2,6 +2,9 @@
 
 NOTOBUKU adalah sistem manajemen perpustakaan dengan fokus interoperabilitas MARC21/RDA dan operasional ILS harian.
 
+## Logo NOTOBUKU
+![Logo NOTOBUKU](assets/logo-notobuku-owl.png)
+
 ## Navigasi Utama
 - [Lelakon NOTOBUKU](Lelakon-NOTOBUKU)
 - [Instalasi dan Quickstart](Instalasi-dan-Quickstart)
@@ -28,3 +31,4 @@ NOTOBUKU adalah sistem manajemen perpustakaan dengan fokus interoperabilitas MAR
 - Repository: `https://github.com/aksatria/notobuku`
 - User docs in-app: `/docs`
 - UAT checklist: `docs/UAT_PRODUKSI_ILS_CORE_CHECKLIST.md`
+
